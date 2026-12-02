@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.AttoAI" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#070A0F</item>
+        <item name="android:statusBarColor">#070A0F</item>
+        <item name="android:navigationBarColor">#070A0F</item>
+    </style>
+</resources>
